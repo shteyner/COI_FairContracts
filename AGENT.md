@@ -69,7 +69,7 @@ Needs the game and Visual Studio Build Tools (the script uses the Roslyn compile
 
 1. Enable the mod and load a save that has an office with the contracts profitability focus.
 2. Open the contract "iron ore for uranium ore". The estimate per ship trip must grow by the bonus percentage. Without the mod it does not change until the multiplier reaches 1.5.
-3. Find the line `FairContracts: scaled N contracts, left M unchanged` in the game log. In version 0.8.8 of the game, N is 55 with no other mods: 56 contracts, one of them already at 1500.
+3. Find the line `FairContracts: scaled N contracts, left M unchanged` in the game log. In game version 0.8.8d the log says `scaled 55 contracts, left 1 unchanged`: the game has 56 contracts and one of them already gives 1500. Each contract another mod adds changes these numbers.
 4. Disable the mod and load the same save: the contracts are back to the vanilla behaviour.
 
 ## After a game update
@@ -102,11 +102,13 @@ The dump tool needs .NET 8. If the system `dotnet` is older, use another install
 2. Build, then pack the folder `dist/FairContracts` into `FairContracts_<version>.zip`. The archive must contain the folder `FairContracts` with `FairContracts.dll`, `manifest.json` and `thumbnail.png`.
 3. On coigame.com open the mod page, "New version", upload the archive.
 4. Update the description on the page if [docs/HUB_DESCRIPTION.md](docs/HUB_DESCRIPTION.md) changed. English is the original text, Russian is added as a translation in the language selector.
+5. Add the new version to [CHANGELOG.md](CHANGELOG.md) and to the Changelog section of the mod settings on the page. The changelog is kept in English only. The site needs the version heading in the form `v1.2.3` on its own line.
 
 Commits, pushes, archives and publishing on the site are done only with the owner's permission.
 
 ## Open items
 
-- The manifest says game version 0.8.8. The site shows "Not verified for 0.8.9".
+- The manifest says `min_game_version` 0.8.8, and the mod was run on 0.8.8d. On the mod page the owner marked it as working on 0.8.8 to 0.8.9.
+- The mod page is a draft until the owner publishes it.
 - The archive of 0.1.0 uploaded to the site was built before the thumbnail was added. The thumbnail on the page was uploaded separately.
 - The thumbnail is generated art. The source and the prompt are in [art/](art/README.md).
