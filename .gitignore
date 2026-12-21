@@ -1,0 +1,13 @@
+bin/
+obj/
+dist/
+*.zip
+.vs/
+*.user
+__pycache__/
+
+# decompiled game code and files derived from it: never commit
+/work/
+
+# rejected thumbnail variants
+/art/variants/

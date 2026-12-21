@@ -1,0 +1,14 @@
+{
+  "id": "FairContracts",
+  "version": "0.1.0",
+  "display_name": "Fair Contracts",
+  "authors": [ "shteyner" ],
+  "description_short": "The contracts profitability bonus applies evenly to every contract instead of being lost to rounding",
+  "description_long": "",
+  "min_game_version": "0.8.8",
+  "can_add_to_saved_game": true,
+  "can_remove_from_saved_game": true,
+  "primary_dlls": [ "FairContracts.dll" ],
+  "primary_mod_class_name": "FairContracts.FairContractsMod",
+  "non_locking_dll_load": true
+}
